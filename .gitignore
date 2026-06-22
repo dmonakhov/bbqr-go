@@ -1,0 +1,4 @@
+/bbqr-go
+*.test
+*.out
+testdata/gen.log
