@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 # Generate golden BBQr vectors from the public-domain Coinkite reference
-# implementation (BBQr.git/python). Run with the project venv active:
+# implementation (https://github.com/coinkite/BBQr). Install the reference and
+# regenerate with:
 #
-#   source ../../.venv/bin/activate   # has the `bbqr` reference installed
+#   pip install bbqr                       # the Coinkite reference package
 #   python3 gen_vectors.py > vectors.json
 #
 # The Go test (vectors_test.go) replays every case through bbqr.Split and
